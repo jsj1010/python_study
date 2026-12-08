@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "C:\\works\\projects\\pro17yolo\\datasets",
+  "weights_dir": "C:\\works\\projects\\weights",
+  "runs_dir": "C:\\works\\projects\\runs",
+  "uuid": "1a888ecec7536d4b43babe33c1ffdb7773f286c98ee5c974d9dd78d4169a3924",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}
