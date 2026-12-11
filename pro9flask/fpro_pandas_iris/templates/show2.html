@@ -18,18 +18,19 @@
         <canvas id="irisChart"></canvas>
     </div>
     
+    <script id="chart-data" type="application/json">
+        {{ {'labels': labels, 'values': values} | tojson }}
+    </script>
     <script>
-        // py가 전달한 데이터
-        const labels = {{labels | tojson}};
-        const values = {{values | tojson}};
+        const chartData = JSON.parse(document.getElementById('chart-data').textContent);
 
         const ctx = document.getElementById('irisChart');
         new Chart(ctx, {
             type:'pie',
             data:{
-                labels:labels,
+                labels:chartData.labels,
                 datasets:[{
-                    data:values,
+                    data:chartData.values,
                     backgroundColor:[
                         'steelblue','orange','lightgreen'
                     ]
